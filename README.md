@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on school and small video game projects<br>👯 I’m looking to collaborate on any unity program<br>🌱 I’m currently learning basics from school and increasing my unity/C# knowledge
+🔭 I’m currently working on school and small video game projects<br>👯 I’m looking to collaborate on any unity program<br>🌱 I’m currently learning basics from school and increasing my unity/C# knowledge and am open to learning Unreal Engine
 
 
 ## 🌐 Socials:
